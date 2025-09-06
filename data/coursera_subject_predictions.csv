@@ -1,0 +1,892 @@
+course_title,pred_subject,pred_confidence,macro_subject
+(ISC)² Systems Security Certified Practitioner (SSCP),Other,0.357288984,Other
+A Crash Course in Causality:  Inferring Causal Effects from Observational Data,Other,0.38322996,Other
+A Crash Course in Data Science,Data Science,0.362752863,Data Science
+A Law Student's Toolkit,Other,0.355272815,Other
+A Life of Happiness and Fulfillment,Business Finance,0.648138071,Finance/Investing
+ADHD: Everyday Strategies for Elementary Students,Other,0.566196324,Other
+AI For Everyone,Data Science,0.360017603,Data Science
+AI For Medical Treatment,Data Science,0.384554847,Data Science
+AI Foundations for Everyone,Data Science,0.373532287,Data Science
+AI for Medical Diagnosis,Data Science,0.384554847,Data Science
+AI for Medical Prognosis,Data Science,0.384554847,Data Science
+AI for Medicine,Data Science,0.384554847,Data Science
+AWS Fundamentals,Other,0.367244383,Other
+AWS Fundamentals: Addressing Security Risk,Business Finance,0.40203549,Finance/Investing
+AWS Fundamentals: Building Serverless Applications,Other,0.541938321,Other
+AWS Fundamentals: Going Cloud-Native,Other,0.343286195,Other
+AWS Fundamentals: Migrating to the Cloud,Other,0.357825781,Other
+Aboriginal Worldviews and Education,Other,0.533624903,Other
+Academic English: Writing,Soft Skills,0.36599499,Other
+Accelerated Computer Science Fundamentals,Other,0.319226336,Other
+Access Controls,Other,0.355272815,Other
+Accounting Analytics,Business Finance,0.819548863,Finance/Investing
+Accounting for Decision Making,Business Finance,0.793588214,Finance/Investing
+Achieving Personal and Professional Success,Other,0.543558793,Other
+Actualización en el manejo del paciente con diabetes mellitus tipo 2,Other,0.36665356,Other
+Addiction Treatment: Clinical Skills for Healthcare Providers,Other,0.400750046,Other
+Advanced Business Analytics,Data Science,0.569139191,Data Science
+Advanced Data Science with IBM,Data Science,0.522878517,Data Science
+Advanced Machine Learning,Data Science,0.326954885,Data Science
+Advanced Machine Learning with TensorFlow on Google Cloud Platform,Web Development,0.636125027,Web Dev
+"Advanced Valuation and Strategy - M&A, Private Equity, and Venture Capital",Business Finance,0.810574586,Finance/Investing
+Advertising and Society,Other,0.533624903,Other
+Age of Cathedrals,Business Finance,0.774404907,Finance/Investing
+Agile Development,Web Development,0.872536553,Web Dev
+Agile Meets Design Thinking,Graphic Design,0.993788323,Web Dev
+Agile with Atlassian Jira,Web Development,0.670335668,Web Dev
+Agile и Scrum в работе над проектами и продуктами,Other,0.355272815,Other
+Algorithmic Toolbox,Other,0.39272225,Other
+Algorithms,Other,0.355272815,Other
+Algorithms for Battery Management Systems,Business Finance,0.654933212,Finance/Investing
+American Contract Law I,Other,0.355272815,Other
+An Introduction to American Law,Other,0.50620901,Other
+An Introduction to Consumer Neuroscience & Neuromarketing,Other,0.50620901,Other
+An Introduction to Programming the Internet of Things (IOT),Other,0.466542195,Other
+Analysing: Numeric and digital literacies,Other,0.497465942,Other
+Anatomy,Other,0.321492275,Other
+"Anatomy of the Chest, Abdomen, and Pelvis",Other,0.505138087,Other
+Anatomy: Musculoskeletal and Integumentary Systems,Other,0.381426003,Other
+Ancient Philosophy: Aristotle and His Successors,Other,0.533624903,Other
+Android App Development,Other,0.580389923,Other
+Animal Behaviour and Welfare,Other,0.533624903,Other
+Antibiotic Stewardship,Other,0.355272815,Other
+Anticorrupción: Introducción a conceptos y perspectiva práctica,Other,0.43530733,Other
+Antimicrobial resistance - theory and methods,Other,0.458694864,Other
+Applied Data Science,Data Science,0.439843919,Data Science
+Applied Data Science Capstone,Data Science,0.439843919,Data Science
+Applied Data Science with Python,Data Science,0.565074629,Data Science
+Applied Machine Learning in Python,Data Science,0.469102053,Data Science
+"Applied Plotting, Charting & Data Representation in Python",Data Science,0.388801165,Data Science
+Aprende a programar con Python,Data Science,0.359930568,Data Science
+Aprender,Other,0.355272815,Other
+Aprendiendo a aprender: Poderosas herramientas mentales con las que podrás dominar temas difíciles (Learning How to Learn),Other,0.317971545,Other
+Architecting with Google Cloud Platform 日本語版,Other,0.490244371,Other
+Architecting with Google Compute Engine,Other,0.47133885,Other
+Architecting with Google Kubernetes Engine 日本語版,Other,0.47133885,Other
+Arizona State University TESOL,Other,0.355272815,Other
+Art & Activity: Interactive Strategies for Engaging with Art,Other,0.405894137,Other
+Art & Ideas: Teaching with Themes,Other,0.443603811,Other
+Arts and Culture Strategy,Business Finance,0.71485288,Finance/Investing
+Arts and Heritage Management,Business Finance,0.732030563,Finance/Investing
+Aspectos básicos de la planificación y la gestión de proyectos,Other,0.385288319,Other
+Astrobiology and the Search for Extraterrestrial Life,Other,0.411538989,Other
+Atención Primaria en Salud: El desafío de las Enfermedades no Transmisibles,Other,0.397213535,Other
+Autism Spectrum Disorder,Other,0.355272815,Other
+Autodesk CAD/CAM for Manufacturing,Other,0.384554847,Other
+Autodesk CAD/CAM/CAE for Mechanical Engineering,Other,0.384554847,Other
+Autodesk Certified Professional: AutoCAD for Design and Drafting Exam Prep,Other,0.543359245,Other
+Autodesk Certified Professional: Revit for Architectural Design Exam Prep,Graphic Design,0.612474196,Web Dev
+BIM Fundamentals for Engineers,Other,0.380359707,Other
+Basic Statistics,Data Science,0.415745693,Data Science
+Bayesian Statistics: From Concept to Data Analysis,Business Finance,0.60414658,Finance/Investing
+Bayesian Statistics: Techniques and Models,Data Science,0.446985548,Data Science
+Become a CBRS Certified Professional Installer by Google,Other,0.401192639,Other
+Become a Journalist: Report the News!,Other,0.384505116,Other
+Become a Sustainable Business Change Agent,Business Finance,0.604573185,Finance/Investing
+Becoming a Sports Agent,Other,0.355272815,Other
+Becoming a changemaker: Introduction to Social Innovation,Other,0.453625217,Other
+Behavioral Finance,Business Finance,0.900766045,Finance/Investing
+Beyond the Sustainable Development Goals (SDGs): Addressing Sustainability and Development,Web Development,0.616203581,Web Dev
+Big Data – Introducción al uso práctico de datos masivos,Data Science,0.475733516,Data Science
+Biohacking Your Brain's Health,Data Science,0.43927097,Data Science
+Biology Meets Programming: Bioinformatics for Beginners,Web Development,0.693163851,Web Dev
+Biostatistics in Public Health,Data Science,0.415600213,Data Science
+Blended Language Learning: Design and Practice for Teachers,Other,0.526057469,Other
+Blockchain,Data Science,0.355272815,Data Science
+Blockchain Revolution,Data Science,0.355272815,Data Science
+Blockchain Revolution in Financial Services,Business Finance,0.791252709,Finance/Investing
+Blockchain: Foundations and Use Cases,Data Science,0.399776914,Data Science
+Boosting Creativity for Innovation,Other,0.384554847,Other
+"Brand Management: Aligning Business, Brand and Behaviour",Business Finance,0.872598495,Finance/Investing
+Branding: The Creative Journey,Other,0.321456267,Other
+Budgeting and Scheduling Projects,Other,0.416306525,Other
+Bugs 101: Insect-Human Interactions,Other,0.355272815,Other
+Build a Modern Computer from First Principles: From Nand to Tetris (Project-Centered Course),Web Development,0.653858994,Web Dev
+Building Batch Data Pipelines on GCP,Other,0.531897869,Other
+Building Conversational Experiences with Dialogflow,Web Development,0.754598368,Web Dev
+Building Resilient Streaming Analytics Systems on GCP,Data Science,0.418271973,Data Science
+Building Scalable Java Microservices with Spring Boot and Spring Cloud,Web Development,0.809857274,Web Dev
+Building Your Leadership Skills,Soft Skills,0.313286112,Other
+Business Analytics,Business Finance,0.608144758,Finance/Investing
+Business English,Business Finance,0.795749177,Finance/Investing
+Business English Communication Skills,Soft Skills,0.535761797,Other
+Business English: Networking,Business Finance,0.795749177,Finance/Investing
+Business Foundations,Business Finance,0.651689763,Finance/Investing
+Business Model Innovation,Business Finance,0.796088308,Finance/Investing
+Business Statistics and Analysis,Business Finance,0.824899676,Finance/Investing
+Business Strategies for A Better World,Business Finance,0.626343896,Finance/Investing
+Business Strategy,Business Finance,0.877316282,Finance/Investing
+Business Technology Management,Business Finance,0.884055095,Finance/Investing
+Business Transformation with Google Cloud,Other,0.377558083,Other
+Business Writing,Business Finance,0.634426377,Finance/Investing
+Business and Financial Modeling,Business Finance,0.927807067,Finance/Investing
+C for Everyone: Programming Fundamentals,Other,0.363422618,Other
+C# Programming for Unity Game Development,Web Development,0.661816529,Web Dev
+COVID-19 Contact Tracing,Other,0.340899582,Other
+COVID-19: What You Need to Know (CME Eligible),Other,0.397649524,Other
+"Cameras, Exposure, and Photography",Other,0.533624903,Other
+Camino a la Excelencia en Gestión de Proyectos,Other,0.382969738,Other
+"Capstone: Retrieving, Processing, and Visualizing Data with Python",Web Development,0.644762852,Web Dev
+Career Success,Other,0.490587214,Other
+Challenging Forensic Science: How Science Should Speak to Court,Other,0.499169016,Other
+Chemicals and Health,Other,0.533624903,Other
+Chicken Behaviour and Welfare,Other,0.533624903,Other
+Child Nutrition and Cooking,Other,0.533624903,Other
+Chinese for HSK 1,Other,0.384554847,Other
+Cisco Networking Basics,Other,0.368179839,Other
+Classical Sociological Theory,Other,0.326729866,Other
+Claves de la Dirección de Empresas,Other,0.439237612,Other
+Climate Change and Health: From Science to Action,Other,0.432550214,Other
+Clinical Terminology for International and U.S. Students,Other,0.453140442,Other
+Cloud Computing,Other,0.309912848,Other
+Cloud Computing Basics (Cloud 101),Other,0.338960169,Other
+Cloud Engineering with Google Cloud,Other,0.455695096,Other
+Coaching Skills for Managers,Other,0.343050918,Other
+Code Yourself! An Introduction to Programming,Other,0.549711862,Other
+Communication Skills for Engineers,Soft Skills,0.400750046,Other
+Communication Strategies for a Virtual Age,Soft Skills,0.489417508,Other
+Compassionate Leadership Through Service Learning with Jane Goodall and Roots & Shoots,Soft Skills,0.464470835,Other
+"Competencias digitales. Herramientas de ofimática (Microsoft Word, Excel, Power Point)",Other,0.45491753,Other
+Competitive Strategy and Organization Design,Other,0.574567515,Other
+Computational Social Science,Other,0.335722277,Other
+Computational Thinking for Problem Solving,Other,0.384554847,Other
+Computer Security and Systems Management,Other,0.526108793,Other
+Conflict Management,Business Finance,0.76232058,Finance/Investing
+Construction Cost Estimating and Cost Control,Business Finance,0.602650605,Finance/Investing
+Construction Management,Business Finance,0.76232058,Finance/Investing
+Construction Project Management,Other,0.573570093,Other
+Construction Scheduling,Other,0.355272815,Other
+Contabilidad para no contadores,Other,0.489556191,Other
+Content Strategy for Professionals,Business Finance,0.624940953,Finance/Investing
+Continuous Delivery & DevOps,Other,0.422889125,Other
+Control of Mobile Robots,Other,0.559145927,Other
+Convolutional Neural Networks,Other,0.355272815,Other
+Convolutional Neural Networks in TensorFlow,Other,0.519995887,Other
+Corporate & Commercial Law I: Contracts & Employment Law,Business Finance,0.604696964,Finance/Investing
+Corporate Finance Essentials,Business Finance,0.749939868,Finance/Investing
+Corporate Strategy,Business Finance,0.779920885,Finance/Investing
+Corporate Sustainability. Understanding and Seizing the Strategic Opportunity,Data Science,0.582024691,Data Science
+"Corrección, estilo y  variaciones de la lengua española",Other,0.431149772,Other
+Cost and Economics in Pricing Strategy,Business Finance,0.769694209,Finance/Investing
+Costos para los Negocios,Other,0.405508687,Other
+Crash Course on Python,Data Science,0.493810603,Data Science
+Creative Problem Solving,Other,0.299824637,Other
+Creative Writing,Soft Skills,0.325420136,Other
+Creative Writing: The Craft of Plot,Soft Skills,0.499365663,Other
+"Creatividad, diseño e innovación: Técnicas y herramientas",Other,0.517639959,Other
+Cuidado de heridas en el ámbito hospitalario,Other,0.4506926,Other
+Cuidados y procedimientos generales en la atención del recién nacido,Other,0.478409777,Other
+Culture-Driven Team Building,Other,0.520692352,Other
+Curanderismo: Traditional Healing Using Plants,Other,0.578562094,Other
+Customer Segmentation and Prospecting,Other,0.533624903,Other
+Cybersecurity,Other,0.355272815,Other
+Cybersecurity and Its Ten Domains,Data Science,0.376301638,Data Science
+Cybersecurity for Business,Business Finance,0.631229258,Finance/Investing
+Cómo hablar bien en público,Other,0.383425444,Other
+Dairy Production and Management,Data Science,0.555484291,Data Science
+Data Analysis and Interpretation,Business Finance,0.720468899,Finance/Investing
+Data Analysis and Presentation Skills: the PwC Approach,Data Science,0.587980182,Data Science
+Data Analysis with Python,Data Science,0.500916513,Data Science
+Data Analytics for Lean Six Sigma,Data Science,0.39435083,Data Science
+Data Collection and Processing with Python,Data Science,0.568770222,Data Science
+Data Engineering on Google Cloud Platform 日本語版,Other,0.497602294,Other
+Data Engineering with Google Cloud,Other,0.505750232,Other
+"Data Engineering, Big Data, and Machine Learning on GCP",Data Science,0.433188545,Data Science
+Data Management for Clinical Research,Business Finance,0.68769568,Finance/Investing
+Data Mining,Other,0.44786506,Other
+Data Science,Data Science,0.439843919,Data Science
+Data Science Math Skills,Data Science,0.336023725,Data Science
+Data Science Methodology,Data Science,0.439843919,Data Science
+Data Science: Foundations using R,Data Science,0.418255322,Data Science
+Data Science: Statistics and Machine Learning,Data Science,0.40899634,Data Science
+Data Visualization and Communication with Tableau,Web Development,0.627709154,Web Dev
+Data Visualization with Advanced Excel,Other,0.501238734,Other
+Data Visualization with Python,Data Science,0.565074629,Data Science
+Data Visualization with Tableau,Data Science,0.507839398,Data Science
+Data Warehousing for Business Intelligence,Business Finance,0.635785653,Finance/Investing
+Data and Health Indicators in Public Health Practice,Other,0.479713523,Other
+Data-driven Decision Making,Other,0.353794162,Other
+Databases and SQL for Data Science,Data Science,0.459328789,Data Science
+De-Mystifying Mindfulness,Other,0.385638943,Other
+Decision-Making and Scenarios,Other,0.323888458,Other
+Deep Learning,Data Science,0.295993738,Data Science
+Democracia y decisiones públicas. Introducción al análisis de políticas públicas,Other,0.408998359,Other
+Dentistry 101,Other,0.355272815,Other
+Dermatology: Trip to skin,Other,0.413436994,Other
+Design Thinking for Innovation,Graphic Design,0.974204323,Web Dev
+Design Thinking for the Greater Good: Innovation in the Social Sector,Other,0.457446515,Other
+Design and Interpretation of Clinical Trials,Graphic Design,0.670136486,Web Dev
+Design and Make Infographics (Project-Centered Course),Other,0.565844263,Other
+Design-Led Strategy: Design thinking for business strategy and entrepreneurship,Graphic Design,0.657966931,Web Dev
+Developing APIs with Google Cloud's Apigee API Platform,Other,0.587073026,Other
+Developing Applications with Google Cloud Platform,Other,0.501430531,Other
+Developing Applications with Google Cloud Platform 日本語版,Other,0.501430531,Other
+Developing Industrial Internet of Things,Other,0.520674877,Other
+Developing Your Musicianship,Other,0.393740503,Other
+Developing Your Musicianship,Other,0.393740503,Other
+Devenir entrepreneur du changement,Other,0.3638748,Other
+Digital Advertising Strategy,Other,0.46564625,Other
+Digital Business Models,Other,0.519730466,Other
+Digital Manufacturing & Design Technology,Graphic Design,0.977503538,Web Dev
+Digital Marketing,Other,0.446840752,Other
+Digital Media and Marketing Strategies,Other,0.400037762,Other
+Digital Product Management,Other,0.486062731,Other
+Digital Product Management: Modern Fundamentals,Other,0.416579018,Other
+Dino 101: Dinosaur Paleobiology,Other,0.355272815,Other
+Discrete Optimization,Other,0.355272815,Other
+Diseño Instruccional: Aprendizaje activo y Pedagogía digital,Graphic Design,0.721792958,Web Dev
+Diseño y Creación de un Emprendimiento Social,Other,0.532452992,Other
+"Divide and Conquer, Sorting and Searching, and Randomized Algorithms",Other,0.533624903,Other
+Dog Emotion and Cognition,Other,0.533624903,Other
+Driving business towards the Sustainable Development Goals,Data Science,0.507851944,Data Science
+Drug Commercialization,Other,0.355272815,Other
+Drug Discovery,Other,0.355272815,Other
+Dynamic Public Speaking,Soft Skills,0.425383433,Other
+EMT Foundations,Other,0.379344657,Other
+Ecology: Ecosystem Dynamics and Conservation,Other,0.50084105,Other
+Econometrics: Methods and Applications,Other,0.380818199,Other
+Economics of Money and Banking,Business Finance,0.750741465,Finance/Investing
+Ecosystem Services: a Method for Sustainable Development,Data Science,0.569656679,Data Science
+Effective Compliance Programs,Other,0.342941231,Other
+Egiptología (Egyptology),Other,0.355272815,Other
+El Abogado del Futuro: Legaltech y la Transformación Digital del Derecho,Other,0.352128218,Other
+Elastic Google Cloud Infrastructure: Scaling and Automation,Other,0.518683721,Other
+Electric Industry Operations and Markets,Other,0.480522975,Other
+Electronic Music Production,Other,0.440096782,Other
+Emerging Technologies: From Smartphones to IoT to Big Data,Data Science,0.380417516,Data Science
+"Energy Production, Distribution & Safety",Other,0.369982984,Other
+Engineering Health: Introduction to Yoga and Physiology,Other,0.46670881,Other
+Engineering Project Management: Initiating and Planning,Other,0.556560849,Other
+English Composition I,Other,0.355272815,Other
+English for Business and Entrepreneurship,Business Finance,0.643468128,Finance/Investing
+English for Career Development,Other,0.567285596,Other
+English for Journalism,Other,0.384554847,Other
+English for Research Publication Purposes,Other,0.384554847,Other
+"English for Science, Technology, Engineering, and Mathematics",Other,0.502378437,Other
+Enterprise Architecture,Other,0.332588567,Other
+Entrepreneurial Finance: Strategy and Innovation,Business Finance,0.915922013,Finance/Investing
+Entrepreneurship,Other,0.355272815,Other
+Entrepreneurship 1: Developing the Opportunity,Other,0.34664565,Other
+Entrepreneurship 2: Launching your Start-Up,Other,0.323249414,Other
+Entrepreneurship 3: Growth Strategies,Business Finance,0.603912813,Finance/Investing
+Entrepreneurship Strategy: From Ideation to Exit,Other,0.575181723,Other
+Entrepreneurship: Launching an Innovative Business,Business Finance,0.641658829,Finance/Investing
+Epidemics - the Dynamics of Infectious Diseases,Business Finance,0.653061379,Finance/Investing
+"Epidemics, Pandemics and Outbreaks",Other,0.533624903,Other
+Epidemiology for Public Health,Other,0.474162216,Other
+Epidemiology in Public Health Practice,Other,0.411393354,Other
+Epidemiology: The Basic Science of Public Health,Other,0.586832721,Other
+Epigenetic Control of Gene Expression,Business Finance,0.671407325,Finance/Investing
+Equine Welfare and Management,Business Finance,0.732030563,Finance/Investing
+Esports,Other,0.355272815,Other
+Essential Epidemiologic Tools for Public Health Practice,Other,0.321674381,Other
+Essential Google Cloud Infrastructure: Core Services,Other,0.471186003,Other
+Essential Google Cloud Infrastructure: Foundation,Other,0.332101706,Other
+Essentials in Clinical Simulations Across the Health Professions,Other,0.268631017,Other
+Essentials of Corporate Finance,Business Finance,0.795304388,Finance/Investing
+Essentials of Global Health,Other,0.447130095,Other
+Estadística y probabilidad,Other,0.355272815,Other
+Evaluación educativa,Other,0.355272815,Other
+"Everyday Excel, Part 1",Business Finance,0.67665498,Finance/Investing
+Everyday Parenting: The ABCs of Child Rearing,Business Finance,0.609129351,Finance/Investing
+Excel Skills for Business,Business Finance,0.601345892,Finance/Investing
+Excel Skills for Business: Advanced,Other,0.596413797,Other
+Excel Skills for Business: Essentials,Other,0.526111576,Other
+Excel Skills for Business: Intermediate I,Other,0.570680501,Other
+Excel Skills for Business: Intermediate II,Other,0.581728612,Other
+Excel to MySQL: Analytic Techniques for Business,Business Finance,0.654978998,Finance/Investing
+Excel/VBA for Creative Problem Solving,Business Finance,0.608322331,Finance/Investing
+"Excel/VBA for Creative Problem Solving, Part 1",Business Finance,0.604638754,Finance/Investing
+Executive Data Science,Data Science,0.439843919,Data Science
+Explorando la Energía Sustentable,Other,0.41266867,Other
+Fashion as Design,Graphic Design,0.834217987,Web Dev
+Feminism and Social Justice,Other,0.418390001,Other
+FinTech Law and Policy,Other,0.533624903,Other
+FinTech: Finance Industry Transformation and Regulation,Business Finance,0.867813527,Finance/Investing
+"FinTech: Foundations, Payments, and Regulations",Other,0.381367683,Other
+Finance & Quantitative Modeling for Analysts,Business Finance,0.810623124,Finance/Investing
+Finance for Non-Finance Professionals,Business Finance,0.810751374,Finance/Investing
+Finance for Non-Financial Managers,Business Finance,0.903416286,Finance/Investing
+Financial Accounting Fundamentals,Business Finance,0.967417712,Finance/Investing
+Financial Acumen for Non-Financial Managers,Business Finance,0.895579565,Finance/Investing
+Financial Engineering and Risk Management Part I,Business Finance,0.927813499,Finance/Investing
+Financial Management,Business Finance,0.931744199,Finance/Investing
+Financial Markets,Business Finance,0.88669526,Finance/Investing
+Financial Markets and Investment Strategy,Business Finance,0.951633258,Finance/Investing
+Financial Reporting,Business Finance,0.847045002,Finance/Investing
+Financial Technology (Fintech) Innovations,Business Finance,0.980747108,Finance/Investing
+Financing and Investing in Infrastructure,Business Finance,0.683541511,Finance/Investing
+Finanzas corporativas,Other,0.53261302,Other
+Finanzas personales,Other,0.578659673,Other
+Finding Purpose and Meaning In Life: Living for What Matters Most,Other,0.509440784,Other
+Fintech: Foundations & Applications of Financial Technology,Business Finance,0.795693815,Finance/Investing
+First Step Korean,Other,0.320521719,Other
+Food & Beverage Management,Business Finance,0.76232058,Finance/Investing
+Forensic Accounting and Fraud Examination,Business Finance,0.838510014,Finance/Investing
+Formulación y evaluación de proyectos complejos,Other,0.385638943,Other
+Foundational Finance for Strategic Decision Making,Business Finance,0.688431453,Finance/Investing
+Foundations of Business Strategy,Business Finance,0.802950125,Finance/Investing
+Foundations of Everyday Leadership,Soft Skills,0.586753997,Other
+Foundations of Global Health,Other,0.575892908,Other
+Foundations of Management,Business Finance,0.732020732,Finance/Investing
+Foundations of Marketing Analytics,Data Science,0.51204636,Data Science
+Foundations of Positive Psychology,Other,0.553226915,Other
+Foundations of Public Health Practice,Other,0.575630165,Other
+From Data to Insights with Google Cloud Platform,Other,0.558285594,Other
+From the Big Bang to Dark Energy,Other,0.401613851,Other
+Front-End Web Development with React,Web Development,0.943707565,Web Dev
+Front-End Web UI Frameworks and Tools: Bootstrap 4,Web Development,0.858616066,Web Dev
+Full Stack Web and Multiplatform Mobile App Development,Web Development,0.822302431,Web Dev
+Full-Stack Web Development with React,Web Development,0.948542877,Web Dev
+Functional Programming Principles in Scala,Other,0.35597923,Other
+Functional Programming in Scala,Other,0.441487916,Other
+Fundamental Neuroscience for Neuroimaging,Other,0.430880512,Other
+Fundamentals of Accounting,Business Finance,0.83028597,Finance/Investing
+Fundamentals of Computing,Other,0.568983356,Other
+Fundamentals of Engineering Exam Review,Other,0.522349381,Other
+Fundamentals of GIS,Other,0.511977985,Other
+Fundamentals of Graphic Design,Graphic Design,0.830594406,Web Dev
+Fundamentals of Immunology,Other,0.568983356,Other
+Fundamentals of Immunology: Innate Immunity and B-Cell Function,Other,0.570652167,Other
+Fundamentals of Music Theory,Other,0.401870333,Other
+Fundamentals of Project Planning and Management,Business Finance,0.651146342,Finance/Investing
+Fundamentals of Quantitative Modeling,Business Finance,0.716463346,Finance/Investing
+Fundamentals of Reinforcement Learning,Other,0.483196128,Other
+Fundamentals of Visualization with Tableau,Data Science,0.389988223,Data Science
+Fundamentos Empresariales,Other,0.343251472,Other
+Fundamentos Estratégicos Empresariales,Other,0.343251472,Other
+Fundamentos de Excel para Negocios,Other,0.54517046,Other
+Fundamentos de Finanzas Empresariales,Other,0.427506435,Other
+Fundamentos de la escritura,Other,0.447762712,Other
+Fundraising and Development,Data Science,0.591211314,Data Science
+Futures Thinking,Business Finance,0.665006189,Finance/Investing
+G Suite Administration,Other,0.355272815,Other
+"GIS, Mapping, and Spatial Analysis",Business Finance,0.69089931,Finance/Investing
+Game Design and Development,Graphic Design,0.614983464,Web Dev
+Game Theory,Other,0.394315131,Other
+Gamification,Other,0.355272815,Other
+Gender and Sexuality: Diversity and Inclusion in the Workplace,Other,0.39597321,Other
+Genomic Data Science,Data Science,0.439843919,Data Science
+Geographic Information Systems  (GIS),Other,0.380406083,Other
+Geopolitics of Europe,Business Finance,0.774404907,Finance/Investing
+Geopolítica y gobernanza global: riesgos y oportunidades,Other,0.355272815,Other
+Gestión de organizaciones efectivas,Other,0.385638943,Other
+Get Interactive: Practical Teaching with Technology,Other,0.355790828,Other
+Getting Started With Music Theory,Other,0.375233204,Other
+Getting Started with AWS Machine Learning,Data Science,0.554675573,Data Science
+Getting Started with Go,Other,0.48565568,Other
+Getting Started with Google Kubernetes Engine,Other,0.518038001,Other
+Getting Started with Google Sheets,Other,0.520386492,Other
+Getting Started with SAS Programming,Web Development,0.606444714,Web Dev
+Global Diplomacy – Diplomacy in the Modern World,Other,0.307576842,Other
+Global Diplomacy: the United Nations in the World,Other,0.346083756,Other
+Global Energy and Climate Policy,Other,0.533624903,Other
+Global Environmental Management,Business Finance,0.76232058,Finance/Investing
+Global Financial Markets and Instruments,Business Finance,0.82948487,Finance/Investing
+Global Financing Solutions  (by EDHEC and Société Générale),Other,0.397767698,Other
+Global Trends for Business and Society,Business Finance,0.643468128,Finance/Investing
+"Globalization, Economic Growth and Stability",Other,0.495950783,Other
+Good with Words: Writing and Editing,Soft Skills,0.429332794,Other
+Google Cloud Platform Big Data and Machine Learning Fundamentals,Data Science,0.495257032,Data Science
+Google Cloud Platform Fundamentals for AWS Professionals,Other,0.400553256,Other
+Google IT Automation with Python,Data Science,0.544495575,Data Science
+Google IT Support,Other,0.286748765,Other
+Grammar and Punctuation,Other,0.533624903,Other
+Graphic Design Elements for Non-Designers,Graphic Design,0.886026644,Web Dev
+Greek and Roman Mythology,Other,0.533624903,Other
+Greening the Economy: Sustainable Cities,Musical Instruments,0.600875264,Soft Skills
+Guitar for Beginners,Musical Instruments,0.938505685,Soft Skills
+Gut Check: Exploring Your Microbiome,Other,0.331798819,Other
+"HTML, CSS, and Javascript for Web Developers",Web Development,0.986563902,Web Dev
+Habilidades Gerenciales,Other,0.355272815,Other
+Hacia una práctica constructivista en el aula,Other,0.374446208,Other
+Hardware Description Languages for FPGA Design,Graphic Design,0.974204323,Web Dev
+Healing with the Arts,Other,0.344053167,Other
+Health Informatics,Other,0.355272815,Other
+Health Information Literacy for Data Analytics,Data Science,0.408227379,Data Science
+Healthcare Law,Other,0.355272815,Other
+Healthcare Marketplace,Other,0.355272815,Other
+Healthcare Organization Operations,Other,0.39347532,Other
+"High Performance Collaboration: Leadership, Teamwork, and Negotiation",Soft Skills,0.414956623,Other
+Homeland Security and Cybersecurity,Other,0.578852043,Other
+"Hotel Management: Distribution, Revenue and Demand Management",Business Finance,0.742827887,Finance/Investing
+How Things Work: An Introduction to Physics,Other,0.518577941,Other
+How To Create a Website in a Weekend! (Project-Centered Course),Web Development,0.74833291,Web Dev
+How to Start Your Own Business,Other,0.521114821,Other
+Human Resource Management: HR for People Managers,Other,0.59032824,Other
+IBM AI Engineering,Data Science,0.355272815,Data Science
+IBM AI Enterprise Workflow,Data Science,0.315595386,Data Science
+IBM Applied AI,Data Science,0.355272815,Data Science
+IBM Customer Engagement Specialist Professional Certificate,Other,0.454056455,Other
+IBM Data Science,Data Science,0.439843919,Data Science
+IT Fundamentals for Cybersecurity,Other,0.358203412,Other
+IT Security: Defense against the digital dark arts,Data Science,0.295229249,Data Science
+"Identifying, Monitoring, and Analyzing Risk and Incident Response and Recovery",Business Finance,0.476211976,Finance/Investing
+Implementación del Marketing Mix,Other,0.467309889,Other
+Implementing RPA with Cognitive Automation and Analytics,Data Science,0.551307085,Data Science
+Improve Your English Communication Skills,Soft Skills,0.324366325,Other
+"Improving Deep Neural Networks: Hyperparameter tuning, Regularization and Optimization",Other,0.376408992,Other
+Improving Leadership & Governance in Nonprofit Organizations,Soft Skills,0.519995887,Other
+In the Studio: Postwar Abstract Painting,Data Science,0.54125415,Data Science
+Indigenous Canada,Other,0.355272815,Other
+Industrial IoT on Google Cloud Platform,Other,0.494260395,Other
+Infectious Disease Modelling,Other,0.410529091,Other
+Influencer Marketing Strategy,Business Finance,0.603244978,Finance/Investing
+"Influencing: Storytelling, Change Management and Governance",Business Finance,0.732030563,Finance/Investing
+Information Security: Context and Introduction,Other,0.592448679,Other
+Information Visualization,Other,0.355272815,Other
+Information​ ​Systems,Other,0.412473376,Other
+Initiating and Planning Projects,Other,0.469592331,Other
+Innovation Management,Business Finance,0.76232058,Finance/Investing
+"Innovation Through Design: Think, Make, Break, Repeat",Graphic Design,0.698141408,Web Dev
+Innovation: From Creativity to Entrepreneurship,Other,0.408217701,Other
+Inspirational Leadership: Leading with Sense,Web Development,0.670335668,Web Dev
+Inspired Leadership,Soft Skills,0.355272815,Other
+Inspiring and Motivating Individuals,Other,0.533624903,Other
+Instructional Design Foundations and Applications,Graphic Design,0.624834668,Web Dev
+Instructional Methods in Health Professions Education,Other,0.389640535,Other
+Integrative Health and Medicine,Other,0.533624903,Other
+Intellectual Property Law,Other,0.355272815,Other
+Interaction Design,Graphic Design,0.993788323,Web Dev
+Intercultural Management,Business Finance,0.76232058,Finance/Investing
+International Business Essentials,Other,0.553983387,Other
+International Cyber Conflicts,Other,0.443126731,Other
+International Humanitarian Law in Theory and Practice,Other,0.431264653,Other
+International Law in Action: A Guide to the International Courts and Tribunals in The Hague,Other,0.495711504,Other
+International Law in Action: the Arbitration of International Disputes,Other,0.536274838,Other
+International Leadership and Organizational Behavior,Soft Skills,0.452599369,Other
+International Marketing & Cross Industry Growth,Other,0.461023775,Other
+International Organizations Management,Business Finance,0.674547011,Finance/Investing
+International Security Management,Other,0.560288919,Other
+International Women's Health and Human Rights,Other,0.397203525,Other
+International migrations: a global issue,Other,0.443126731,Other
+Internet Connection: How to Get Online?,Other,0.549866106,Other
+Internet Giants: The Law and Economics of Media Platforms,Business Finance,0.648850486,Finance/Investing
+Interviewing and Resume Writing in English,Soft Skills,0.371029542,Other
+Introducción a Data Science: Programación Estadística con R,Data Science,0.404230922,Data Science
+Introducción a la programación en Python I: Aprendiendo a programar con Python,Data Science,0.335300839,Data Science
+Introduction aux Droits de l’Homme,Other,0.402082441,Other
+Introduction to Ableton Live,Other,0.535933996,Other
+Introduction to Artificial Intelligence (AI),Data Science,0.516444315,Data Science
+Introduction to Big Data,Data Science,0.524611984,Data Science
+Introduction to Blockchain Technologies,Data Science,0.516444315,Data Science
+Introduction to Breast Cancer,Other,0.516444315,Other
+Introduction to Business Analytics: Communicating with Data,Data Science,0.511775622,Data Science
+Introduction to CSS3,Web Development,0.711290723,Web Dev
+Introduction to Calculus,Other,0.516444315,Other
+Introduction to Chemistry:  Reactions and Ratios,Web Development,0.495366643,Web Dev
+Introduction to Classical Music,Other,0.441663321,Other
+Introduction to Cloud Computing,Other,0.427231763,Other
+Introduction to Computer Programming,Data Science,0.539272976,Data Science
+Introduction to Computer Science and Programming,Web Development,0.629011062,Web Dev
+Introduction to Corporate Finance,Business Finance,0.84763129,Finance/Investing
+Introduction to Cyber Attacks,Other,0.516444315,Other
+Introduction to Cyber Security,Other,0.454454099,Other
+Introduction to Cybersecurity Tools & Cyber Attacks,Other,0.391642548,Other
+Introduction to Data Analysis Using Excel,Business Finance,0.815324315,Finance/Investing
+Introduction to Data Science,Data Science,0.520407738,Data Science
+Introduction to Data Science in Python,Data Science,0.462788208,Data Science
+Introduction to Dental Medicine,Other,0.516444315,Other
+Introduction to Discrete Mathematics for Computer Science,Other,0.506795354,Other
+Introduction to Electronics,Other,0.516444315,Other
+Introduction to Embedded Systems Software and Development Environments,Other,0.561081396,Other
+Introduction to Engineering Mechanics,Other,0.516444315,Other
+Introduction to Environmental Law and Policy,Other,0.46670881,Other
+Introduction to Financial Accounting,Business Finance,0.961575866,Finance/Investing
+Introduction to Forensic Science,Other,0.516444315,Other
+Introduction to Game Development,Other,0.53694404,Other
+Introduction to Genetics and Evolution,Other,0.46670881,Other
+Introduction to Genomic Technologies,Other,0.516444315,Other
+Introduction to HTML5,Web Development,0.799020641,Web Dev
+Introduction to Imagemaking,Other,0.516444315,Other
+Introduction to Intellectual Property,Other,0.516444315,Other
+Introduction to International Criminal Law,Other,0.541753627,Other
+Introduction to Marketing,Other,0.46531726,Other
+Introduction to Mathematical Thinking,Other,0.516444315,Other
+Introduction to Operations Management,Business Finance,0.685675805,Finance/Investing
+Introduction to Personal Branding,Other,0.590675828,Other
+Introduction to Philosophy,Other,0.516444315,Other
+Introduction to Portfolio Construction and Analysis with Python,Data Science,0.562957985,Data Science
+Introduction to Probability and Data,Other,0.507494602,Other
+Introduction to Programming in C,Other,0.495683683,Other
+Introduction to Programming with MATLAB,Web Development,0.639835953,Web Dev
+Introduction to Psychology,Other,0.494636677,Other
+Introduction to Scripting in Python,Data Science,0.481282454,Data Science
+Introduction to Self-Driving Cars,Other,0.464713629,Other
+Introduction to Spreadsheets and Models,Other,0.543951673,Other
+Introduction to Statistics & Data Analysis in Public Health,Business Finance,0.750355664,Finance/Investing
+Introduction to Sustainability,Data Science,0.516444315,Data Science
+Introduction to Systematic Review and Meta-Analysis,Business Finance,0.7422129,Finance/Investing
+Introduction to Systems Engineering,Other,0.515162781,Other
+"Introduction to TensorFlow for Artificial Intelligence, Machine Learning, and Deep Learning",Data Science,0.442940639,Data Science
+Introduction to Thermodynamics: Transferring Energy from Here to There,Other,0.418771408,Other
+"Introduction to Trading, Machine Learning & GCP",Business Finance,0.818027564,Finance/Investing
+Introduction to Typography,Other,0.406373552,Other
+Introduction to User Experience Design,Other,0.461478345,Other
+Introduction to User Experience Principles and Processes,Other,0.429434246,Other
+Introduction to Web Development,Web Development,0.919084584,Web Dev
+Introduction to the Biology of Cancer,Business Finance,0.702978473,Finance/Investing
+Introductory Human Physiology,Other,0.386406598,Other
+Introdução aos Princípios e Práticas da Gestão De Projetos,Other,0.338680466,Other
+Introdução à Ciência da Computação com Python Parte 1,Data Science,0.294762012,Data Science
+Investment Management,Business Finance,0.872664101,Finance/Investing
+Investment Management with Python and Machine Learning,Data Science,0.444896779,Data Science
+Investment and Portfolio Management,Business Finance,0.797515883,Finance/Investing
+Japanese for beginners 1,Other,0.383037871,Other
+Java Programming and Software Engineering Fundamentals,Other,0.574721283,Other
+Java Programming: Solving Problems with Software,Web Development,0.610576707,Web Dev
+Julia Scientific Programming,Other,0.561804819,Other
+Kotlin for Java Developers,Web Development,0.612218695,Web Dev
+L'excellence opérationnelle en pratique,Other,0.38830424,Other
+"L'impact investing, la finance qui change le monde",Business Finance,0.834344334,Finance/Investing
+Leadership Development for Engineers,Web Development,0.664673867,Web Dev
+Leadership in 21st Century Organizations,Soft Skills,0.519995887,Other
+Leading Healthcare Quality and Safety,Other,0.381208887,Other
+Leading People and Teams,Other,0.403755883,Other
+"Leading for Equity, Diversity and Inclusion in Higher Education",Business Finance,0.552429676,Finance/Investing
+Leading: Human Resource Management and Leadership,Business Finance,0.732030563,Finance/Investing
+Learn Chinese: HSK Test Preparation,Other,0.289685203,Other
+Learn English,Other,0.428469932,Other
+Learn English: Advanced Academic Speaking and Listening,Soft Skills,0.568132156,Other
+Learn English: Advanced Grammar and Punctuation,Other,0.568132156,Other
+Learn English: Intermediate Grammar,Other,0.490594466,Other
+Learn Mandarin Chinese,Other,0.428469932,Other
+Learn SQL Basics for Data Science,Web Development,0.635688821,Web Dev
+Learn Spanish: Basic Spanish Vocabulary,Other,0.388598081,Other
+Learn to Program: The Fundamentals,Other,0.347889646,Other
+Learn to Speak Korean 1,Other,0.36366698,Other
+Learning to Teach Online,Other,0.313294807,Other
+Legal Tech & Startups,Other,0.409285053,Other
+Les Fondamentaux de la Négociation,Other,0.431149772,Other
+Liderazgo efectivo para el siglo XXI,Other,0.586542244,Other
+Linear Circuits 1: DC Analysis,Business Finance,0.703044999,Finance/Investing
+Love as a Force for Social Justice,Other,0.349650158,Other
+Machine Learning,Data Science,0.28652355,Data Science
+Machine Learning,Data Science,0.28652355,Data Science
+Machine Learning Foundations: A Case Study Approach,Data Science,0.453379678,Data Science
+Machine Learning and Reinforcement Learning in Finance,Data Science,0.55528227,Data Science
+Machine Learning for All,Data Science,0.306017962,Data Science
+Machine Learning for Business Professionals,Data Science,0.560974924,Data Science
+Machine Learning for Trading,Business Finance,0.819534284,Finance/Investing
+Machine Learning with Python,Data Science,0.577575963,Data Science
+Machine Learning with TensorFlow on Google Cloud Platform,Web Development,0.622936327,Web Dev
+Magic in the Middle Ages,Other,0.369227093,Other
+Making Architecture,Other,0.303646838,Other
+Management of Fashion and Luxury Companies,Business Finance,0.842373464,Finance/Investing
+Managerial Accounting Fundamentals,Business Finance,0.783954675,Finance/Investing
+Managerial Economics and Business Analysis,Business Finance,0.879257633,Finance/Investing
+Managing Innovation and Design Thinking,Graphic Design,0.783318973,Web Dev
+Managing Project Risks and Changes,Business Finance,0.415566413,Finance/Investing
+Managing Social and Human Capital,Other,0.559257562,Other
+Managing Your Health: The Role of Physical Therapy and Exercise,Business Finance,0.667118074,Finance/Investing
+Market Research,Business Finance,0.785004069,Finance/Investing
+Marketing Digital,Other,0.446840752,Other
+Marketing Digital,Other,0.446840752,Other
+Marketing Gerencial,Other,0.361381995,Other
+Marketing Mix Implementation,Other,0.361381995,Other
+Marketing Strategy,Business Finance,0.603244978,Finance/Investing
+Marketing Verde,Other,0.361381995,Other
+Marketing con Redes Sociales,Other,0.30244503,Other
+Marketing in a Digital World,Other,0.509540848,Other
+Mastering Data Analysis in Excel,Business Finance,0.755836573,Finance/Investing
+Mastering Final Cut Pro,Other,0.462835868,Other
+Mastering Software Development in R,Other,0.569177582,Other
+Materials Science: 10 Things Every Engineer Should Know,Other,0.437399545,Other
+Mathematics for Data Science,Data Science,0.440577618,Data Science
+Mathematics for Machine Learning,Data Science,0.318844192,Data Science
+Mathematics for Machine Learning: Linear Algebra,Data Science,0.309068761,Data Science
+Mathematics for Machine Learning: Multivariate Calculus,Data Science,0.318844192,Data Science
+Mathematics for Machine Learning: PCA,Data Science,0.318844192,Data Science
+Medical Cannabis: The Health Effects of THC and CBD,Other,0.51506861,Other
+Medical Neuroscience,Other,0.355272815,Other
+Memoir and Personal Essay: Write About Yourself,Other,0.515085327,Other
+Methods and Statistics in Social Sciences,Data Science,0.428951566,Data Science
+Microeconomics Principles,Business Finance,0.437430185,Finance/Investing
+Microeconomics: The Power of Markets,Business Finance,0.648246617,Finance/Investing
+Mindshift: Break Through Obstacles to Learning and Discover Your Hidden Potential,Other,0.35757408,Other
+Miracles of Human Language: An Introduction to Linguistics,Business Finance,0.620427789,Finance/Investing
+Model Thinking,Other,0.588029806,Other
+Modeling Risk and Realities,Business Finance,0.686424885,Finance/Investing
+Modern Art & Ideas,Other,0.434918091,Other
+Modern Big Data Analysis with SQL,Data Science,0.450287874,Data Science
+"Modern Robotics:  Mechanics, Planning, and Control",Other,0.384821644,Other
+Modernizing Data Lakes and Data Warehouses with GCP,Other,0.507260476,Other
+Moral Foundations of Politics,Other,0.575892908,Other
+More Introduction to Financial Accounting,Business Finance,0.946327396,Finance/Investing
+Mountains 101,Data Science,0.355272815,Data Science
+Municipal Solid Waste Management in Developing Countries,Other,0.462475432,Other
+Music Business,Other,0.4687799,Other
+Music Business Foundations,Other,0.472211823,Other
+Music Production,Other,0.440096782,Other
+Nanotechnology: A Maker’s Course,Other,0.302535992,Other
+Natural Language Processing in TensorFlow,Other,0.31526683,Other
+Negociación exitosa: Estrategias y habilidades esenciales (en español),Other,0.453019648,Other
+"Negotiation, Mediation and Conflict Resolution",Soft Skills,0.533624903,Other
+Networking and Security Architecture with VMware NSX,Web Development,0.641646071,Web Dev
+Networking in Google Cloud,Other,0.392784261,Other
+Neural Networks and Deep Learning,Data Science,0.401500204,Data Science
+Neurolinguistics,Other,0.355272815,Other
+New Approaches to Countering Terror: Countering Violent Extremism,Other,0.316225326,Other
+Newborn Baby Care,Other,0.355272815,Other
+Nutrición y obesidad: control de sobrepeso,Other,0.406182377,Other
+Nutrition and Lifestyle in Pregnancy,Other,0.431796855,Other
+Object Oriented Java Programming: Data Structures and Beyond,Web Development,0.6225161,Web Dev
+Object Oriented Programming in Java,Other,0.572564765,Other
+Object-Oriented Data Structures in C++,Other,0.412946407,Other
+Object-Oriented Design,Graphic Design,0.609360073,Web Dev
+Oil & Gas Industry Operations and Markets,Other,0.546746859,Other
+"Open Source Software Development, Linux and Git",Web Development,0.607080811,Web Dev
+Operating Systems and You: Becoming a Power User,Other,0.413434496,Other
+Operations Analytics,Data Science,0.379073118,Data Science
+Optical Engineering,Other,0.355272815,Other
+Organizational Leadership,Soft Skills,0.355272815,Other
+Osteoarchaeology: The Truth in Our Bones,Other,0.316872415,Other
+Palliative Care: It's Not Just Hospice Anymore,Other,0.365717401,Other
+Palo Alto Networks Cybersecurity,Other,0.355272815,Other
+"Parallel, Concurrent, and Distributed Programming in Java",Web Development,0.62728401,Web Dev
+Particle Physics: an Introduction,Other,0.450323915,Other
+Patient Safety,Other,0.355272815,Other
+Patrocinio Deportivo,Other,0.355272815,Other
+People Analytics,Data Science,0.3243047,Data Science
+Perfect Tenses and Modals,Other,0.35468734,Other
+Periodismo digital y combate a las fake news,Other,0.467734964,Other
+Photography Basics and Beyond: From Smartphone to DSLR,Other,0.397311386,Other
+Plant Bioinformatic Methods,Other,0.440146106,Other
+Politics and Economics of International Energy,Business Finance,0.715104299,Finance/Investing
+Positive Psychiatry and Mental Health,Other,0.533624903,Other
+Positive Psychology,Other,0.381496271,Other
+Positive Psychology: Applications and Interventions,Other,0.400140353,Other
+Positive Psychology: Martin E. P. Seligman’s Visionary Science,Other,0.381496271,Other
+Positive Psychology: Resilience Skills,Other,0.305903865,Other
+Power Electronics,Other,0.352643369,Other
+Practical Data Science with MATLAB,Data Science,0.444258087,Data Science
+Practical Time Series Analysis,Business Finance,0.652291324,Finance/Investing
+Preparing for the Google Cloud Associate Cloud Engineer Exam,Other,0.367349093,Other
+Preparing to Manage Human Resources,Other,0.345689396,Other
+"Presentation Skills: Speechwriting, Slides and Delivery",Soft Skills,0.359338577,Other
+Pricing Strategy Optimization,Business Finance,0.709661297,Finance/Investing
+Primeros Auxilios Psicológicos (PAP),Other,0.355272815,Other
+Private Equity and Venture Capital,Business Finance,0.710845906,Finance/Investing
+Probabilistic Graphical Models 1: Representation,Soft Skills,0.472073453,Other
+Probability and Statistics: To p or not to p?,Data Science,0.469836688,Data Science
+Process Mining: Data science in Action,Data Science,0.42328198,Data Science
+"Programming Foundations with JavaScript, HTML and CSS",Web Development,0.974219485,Web Dev
+Programming Fundamentals,Other,0.49786271,Other
+Programming for Everybody (Getting Started with Python),Web Development,0.685150019,Web Dev
+Programming with Google Go,Other,0.578254622,Other
+Project Execution,Other,0.424773339,Other
+Project Launch,Other,0.402245953,Other
+Project Management & Other Tools for Career Development,Other,0.429308338,Other
+Project Management Principles and Practices,Other,0.584641805,Other
+Psychological First Aid,Data Science,0.311137612,Data Science
+Public Policy Challenges of the 21st Century,Other,0.579743733,Other
+Python Basics,Data Science,0.551325783,Data Science
+Python Classes and Inheritance,Web Development,0.64025887,Web Dev
+Python Data Structures,Data Science,0.451576562,Data Science
+"Python Functions, Files, and Dictionaries",Data Science,0.440296455,Data Science
+Python and Statistics for Financial Analysis,Business Finance,0.82255997,Finance/Investing
+Python for Data Science and AI,Data Science,0.479237167,Data Science
+Python for Everybody,Data Science,0.396900482,Data Science
+Quantitative Methods,Other,0.533419302,Other
+Queering Identities: LGBTQ+ Sexuality and Gender Identity,Other,0.338441389,Other
+R Programming,Data Science,0.561804819,Data Science
+"Ready, Set, Future! Introduction to Futures Thinking",Other,0.58275691,Other
+Recommender Systems,Other,0.412473376,Other
+"Recruiting, Hiring, and Onboarding Employees",Other,0.533624903,Other
+Reinforcement Learning,Other,0.28652355,Other
+Renewable Energy and Green Building Entrepreneurship,Web Development,0.650906944,Web Dev
+Reporting extra-financier et stratégie RSE,Other,0.451014478,Other
+Requirements Engineering: Secure Software  Specifications,Other,0.324991844,Other
+Research Data Management and Sharing,Other,0.589625941,Other
+"Resilience in Children Exposed to Trauma, Disaster and War: Global Perspectives",Other,0.390293141,Other
+Responsive Website Development and Design,Web Development,0.716170841,Web Dev
+Rethinking International Tax Law,Business Finance,0.708882685,Finance/Investing
+Revisão Sistemática e Meta-análise,Other,0.355272815,Other
+Robotics,Other,0.355272815,Other
+Roman Architecture,Other,0.335941457,Other
+Russian Alphabet,Other,0.355272815,Other
+Russian for beginners А1. Русский язык: A1,Other,0.539617722,Other
+Réussir le Changement,Other,0.430597038,Other
+SAS Programmer,Other,0.355272815,Other
+SAS Visual Business Analytics,Data Science,0.553410966,Data Science
+SQL for Data Science,Data Science,0.36891467,Data Science
+Sales Operations/Management,Other,0.553979737,Other
+Sales Training for High Performing Teams,Data Science,0.479929435,Data Science
+Sample-based Learning Methods,Other,0.341416769,Other
+Scaling Operations: Linking Strategy and Execution,Business Finance,0.624758534,Finance/Investing
+School Health for Children and Adolescents,Other,0.377782468,Other
+Science of Exercise,Business Finance,0.774404907,Finance/Investing
+Search Engine Optimization Fundamentals,Other,0.34761125,Other
+Secure Coding Practices,Other,0.568251785,Other
+Security & Safety Challenges in a Globalized World,Other,0.405018429,Other
+Security in Google Cloud Platform,Other,0.504063265,Other
+Self-Driving Cars,Other,0.35659922,Other
+Sequence Models,Other,0.472073453,Other
+Sexualidad...mucho más que sexo,Other,0.355272815,Other
+Sharpened Visions: A Poetry Workshop,Other,0.461294965,Other
+Site Reliability Engineering: Measuring and Managing Reliability,Other,0.554322366,Other
+Six Sigma Green Belt,Other,0.355272815,Other
+Six Sigma and the Organization (Advanced),Other,0.345683449,Other
+"Sleep: Neurobiology, Medicine, and Society",Other,0.533624903,Other
+Smart Cities – Management of Smart Urban Infrastructures,Business Finance,0.713160302,Finance/Investing
+Social Entrepreneurship,Other,0.335722277,Other
+Social Media Marketing,Other,0.318509285,Other
+"Social Norms, Social Change I",Other,0.335722277,Other
+Social Policy for Social Services & Health Practitioners,Other,0.341754406,Other
+Social Psychology,Other,0.362830957,Other
+Social and Economic Networks:  Models and Analysis,Business Finance,0.673995344,Finance/Investing
+Software Design and Architecture,Graphic Design,0.647560706,Web Dev
+Software Development Lifecycle,Other,0.55195757,Other
+Software Processes and Agile Practices,Other,0.340419654,Other
+Software Product Management,Other,0.574995545,Other
+Solar Energy Basics,Other,0.368179839,Other
+Songwriting: Writing the Lyrics,Soft Skills,0.357197389,Other
+Soporte de Tecnologías de la Información de Google,Other,0.456181049,Other
+Spacecraft Dynamics and Control,Other,0.545665741,Other
+Spanish Vocabulary: Meeting People,Other,0.315465399,Other
+"Speak English Professionally: In Person, Online & On the Phone",Other,0.350553198,Other
+Sports Marketing,Other,0.361381995,Other
+Sports and Society,Other,0.533624903,Other
+Stanford Introduction to Food and Health,Other,0.46670881,Other
+Stanford's Short Course on Breastfeeding,Other,0.302681716,Other
+Statistical Analysis with R for Public Health,Business Finance,0.627936335,Finance/Investing
+Statistics with Python,Data Science,0.471973537,Data Science
+Statistics with R,Data Science,0.361568895,Data Science
+Stories of Infection,Business Finance,0.774404907,Finance/Investing
+Strategic Business Analytics,Business Finance,0.608144758,Finance/Investing
+Strategic Business Management - Microeconomics,Business Finance,0.884055095,Finance/Investing
+Strategic Leadership and Management,Business Finance,0.732030563,Finance/Investing
+Strategic Management,Business Finance,0.76232058,Finance/Investing
+Strategic Management and Innovation,Business Finance,0.732030563,Finance/Investing
+Strategic Sales Management,Other,0.578456085,Other
+Strategising: Management for Global Competitive Advantage,Business Finance,0.652505872,Finance/Investing
+Strategy and Sustainability,Business Finance,0.71485288,Finance/Investing
+Structuring Machine Learning Projects,Data Science,0.493716411,Data Science
+Success,Other,0.470130159,Other
+Successful Negotiation: Essential Strategies and Skills,Soft Skills,0.469965089,Other
+Summary Statistics in Public Health,Data Science,0.465067681,Data Science
+Supply Chain Analytics,Data Science,0.350800204,Data Science
+Supply Chain Finance and Blockchain Technology,Business Finance,0.801339424,Finance/Investing
+Supply Chain Logistics,Data Science,0.355272815,Data Science
+Supply Chain Management,Business Finance,0.76232058,Finance/Investing
+Supply Chain Operations,Data Science,0.39347532,Data Science
+Supply Chain Principles,Data Science,0.437430185,Data Science
+Supporting children with difficulties in reading and writing,Soft Skills,0.409430957,Other
+Survey Data Collection and Analytics,Data Science,0.442386995,Data Science
+Sustainable Tourism – promoting environmental public health,Data Science,0.467885762,Data Science
+Swift 5 iOS Application Developer,Other,0.445952479,Other
+System Administration and IT Infrastructure Services,Other,0.330788581,Other
+Systems Biology and Biotechnology,Other,0.418336873,Other
+Systems Thinking In Public Health,Other,0.442318235,Other
+"TESOL Certificate, Part 1: Teach English Now!",Other,0.46494266,Other
+"TESOL Certificate, Part 2: Teach English Now!",Other,0.46494266,Other
+Teach English Now! Foundational Principles,Other,0.376685716,Other
+Teach English Now! Teaching Language Online,Other,0.339563912,Other
+Teaching Character and Creating Positive Classrooms,Other,0.431437596,Other
+Teamwork Skills: Communicating Effectively in Groups,Soft Skills,0.515092663,Other
+Technical Support Fundamentals,Other,0.584191111,Other
+TensorFlow in Practice,Other,0.325763617,Other
+TensorFlow: Data and Deployment,Other,0.408633554,Other
+Terrorism and Counterterrorism: Comparing Theory and Practice,Other,0.405699622,Other
+The Addicted Brain,Musical Instruments,0.600875264,Soft Skills
+The Art of Music Production,Other,0.429799047,Other
+The Art of Sales: Mastering the Selling Process,Other,0.348689564,Other
+The Arts and Science of Relationships: Understanding Human Needs,Other,0.585575961,Other
+The Bits and Bytes of Computer Networking,Business Finance,0.668531225,Finance/Investing
+The Business of Health Care,Business Finance,0.764665763,Finance/Investing
+The Business of Music Production,Other,0.525416125,Other
+The Changing Global Order,Musical Instruments,0.600875264,Soft Skills
+The Cycle: Management of Successful Arts and Cultural Organizations,Business Finance,0.743903636,Finance/Investing
+The DIY Musician,Other,0.375811296,Other
+The Data Scientist’s Toolbox,Other,0.427725574,Other
+The Economics of Health Care Delivery,Business Finance,0.719681952,Finance/Investing
+The Global Financial Crisis,Business Finance,0.948316132,Finance/Investing
+The Horse Course: Introduction to Basic Care and Management,Other,0.583762546,Other
+The Manager's Toolkit: A Practical Guide to Managing People at Work,Other,0.416203884,Other
+"The Modern World, Part One: Global History from 1760 to 1910",Other,0.34979396,Other
+"The Modern World, Part Two: Global History since 1910",Other,0.392091017,Other
+The Oral Cavity: Portal to Health and Disease,Other,0.40457002,Other
+The Power of Macroeconomics: Economic Principles in the Real World,Business Finance,0.512295821,Finance/Investing
+The Power of Microeconomics: Economic Principles in the Real World,Business Finance,0.512295821,Finance/Investing
+The Pronunciation of American English,Business Finance,0.645716971,Finance/Investing
+The Science of Gastronomy,Business Finance,0.645716971,Finance/Investing
+The Science of Stem Cells,Business Finance,0.645716971,Finance/Investing
+The Science of Success: What Researchers Know that You Should Know,Other,0.571025707,Other
+The Science of Training Young Athletes,Business Finance,0.631996948,Finance/Investing
+The Science of Well-Being,Business Finance,0.645716971,Finance/Investing
+The Singer Songwriter,Other,0.390434177,Other
+The Social Context of Mental Health and Illness,Other,0.561899372,Other
+The Strategy of Content Marketing,Business Finance,0.72617357,Finance/Investing
+"The Sustainable Development Goals – A global, transdisciplinary vision for the future",Data Science,0.336303536,Data Science
+The Teacher and Social and Emotional Learning (SEL),Other,0.437640327,Other
+The Technology of Music Production,Other,0.500971914,Other
+The Truth About Cats and Dogs,Other,0.473667113,Other
+The hidden value – Lean in manufacturing and services,Other,0.444102373,Other
+Think Again I: How to Understand Arguments,Data Science,0.532443208,Data Science
+Tools for Data Science,Data Science,0.340801987,Data Science
+Trading Strategies in Emerging Markets,Business Finance,0.918667401,Finance/Investing
+"Transmedia Storytelling: Narrative worlds, emerging technologies, and global audiences",Other,0.533624903,Other
+Tricky American English Pronunciation,Other,0.355272815,Other
+Troubles du spectre de l'autisme : diagnostic,Other,0.381927171,Other
+U.S. Federal Taxation,Other,0.355272815,Other
+UCI Project Management,Other,0.573570093,Other
+UI / UX Design,Graphic Design,0.6744867,Web Dev
+UX Design Fundamentals,Graphic Design,0.71153531,Web Dev
+Understanding Cancer Metastasis,Other,0.436094813,Other
+Understanding Clinical Research: Behind the Statistics,Data Science,0.473213223,Data Science
+Understanding Einstein: The Special Theory of Relativity,Business Finance,0.602909951,Finance/Investing
+Understanding Medical Research: Your Facebook Friend is Wrong,Other,0.407287057,Other
+Understanding Modern Finance,Business Finance,0.659512479,Finance/Investing
+Understanding Plants - Part I: What a Plant Knows,Other,0.449907293,Other
+Understanding Research Methods,Other,0.47487504,Other
+Understanding and Visualizing Data with Python,Web Development,0.608648375,Web Dev
+Understanding the Brain: The Neurobiology of Everyday Life,Data Science,0.591577674,Data Science
+Unity Certified Programmer Exam Preparation,Other,0.406747979,Other
+Unity XR: How to Build AR and VR Apps,Web Development,0.704078467,Web Dev
+University Teaching,Other,0.355272815,Other
+Unraveling the Cycling City,Musical Instruments,0.600875264,Soft Skills
+User Experience Research and Design,Other,0.557415093,Other
+User Interface Design,Graphic Design,0.836856072,Web Dev
+Using Databases with Python,Web Development,0.704782733,Web Dev
+Using Python to Access Web Data,Web Development,0.875336439,Web Dev
+Using Python to Interact with the Operating System,Data Science,0.578968293,Data Science
+Value Chain Management,Business Finance,0.759134894,Finance/Investing
+Version Control with Git,Other,0.345305155,Other
+Viral Marketing and How to Craft Contagious Content,Other,0.457769759,Other
+Virtual Reality,Other,0.346058619,Other
+Virtual Teacher,Other,0.32005796,Other
+Vital Signs: Understanding What the Body Is Telling Us,Other,0.453707078,Other
+Web Applications for Everybody,Web Development,0.762991358,Web Dev
+Web Design for Everybody: Basics of Web Development & Coding,Web Development,0.85791362,Web Dev
+Weight Management: Beyond Balancing Calories,Business Finance,0.632086368,Finance/Investing
+What Is Contemporary Art?,Other,0.365685309,Other
+What future for education?,Other,0.471602559,Other
+What is Compliance?,Other,0.421825094,Other
+What is Data Science?,Data Science,0.460121019,Data Science
+What is Social?,Other,0.400028293,Other
+Wine Tasting: Sensory Techniques for Wine Analysis,Business Finance,0.678269431,Finance/Investing
+Wonders of Ancient Egypt,Business Finance,0.774404907,Finance/Investing
+Write A Feature Length Screenplay For Film Or Television,Other,0.361412616,Other
+Write Professional Emails in English,Data Science,0.388645211,Data Science
+Write Your First Novel,Other,0.340435116,Other
+Writing in the Sciences,Soft Skills,0.378563939,Other
+e-Learning Ecologies: Innovative Approaches to Teaching and Learning for the Digital Age,Other,0.255943629,Other
+iOS App Development with Swift,Web Development,0.678809687,Web Dev
+¿Qué hacen los buenos directivos? Prioridades de la Alta Dirección,Other,0.37342194,Other
+Étudier en France: French Intermediate course B1-B2,Other,0.39357945,Other
+Éxito Profesional,Other,0.355272815,Other
+Искусство ведения бизнеса,Other,0.355272815,Other
+Искусство разработки на современном C++,Other,0.355272815,Other
+Корпоративные финансы и стоимость компании,Other,0.355272815,Other
+Математика и Python для анализа данных,Data Science,0.509436509,Data Science
+Машинное обучение и анализ данных,Other,0.355272815,Other
+Основы Digital Маркетинга,Graphic Design,0.652019182,Web Dev
+Основы программирования на Python,Data Science,0.509436509,Data Science
+Основы разработки на C++: белый пояс,Other,0.355272815,Other
+Погружение в Python,Data Science,0.509436509,Data Science
+Программирование на Python,Data Science,0.509436509,Data Science
+Психолингвистика (Psycholinguistics),Other,0.355272815,Other
+Разработка интерфейсов: вёрстка и JavaScript,Web Development,0.984789675,Web Dev
+Русский как иностранный,Other,0.355272815,Other
+Финансовые инструменты для частного инвестора,Other,0.355272815,Other
